@@ -1,6 +1,6 @@
 # Soheil Fallah
 
-AI for image analysis and synthetic data, especially medical imaging. Based in London.
+AI for medical imaging, image analysis and synthetic data. Based in London.
 
 - Data and Research Lead, West London NHS Trust
 - AI adoption strategist and AI consultant: AI agents, MCP integrations and automation
